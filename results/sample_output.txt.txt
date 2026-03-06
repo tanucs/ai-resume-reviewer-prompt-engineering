@@ -1,0 +1,16 @@
+Strengths:
+- Clear educational background
+- Good foundational skills in Python and SQL
+- Relevant internship experience
+
+Weaknesses:
+- Limited technical projects
+- Missing advanced tools such as Power BI or Machine Learning
+
+Suggestions:
+- Add more technical projects
+- Include measurable achievements
+- Highlight internship contributions
+
+Resume Score:
+72/100

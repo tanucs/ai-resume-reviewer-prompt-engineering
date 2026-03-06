@@ -1,0 +1,11 @@
+You are an experienced HR recruiter.
+
+Review the following resume and provide feedback.
+
+Resume:
+{resume_text}
+
+Provide:
+1. Strengths
+2. Missing Skills
+3. Suggestions for Improvement

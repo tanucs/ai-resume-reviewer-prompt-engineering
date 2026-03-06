@@ -1,0 +1,20 @@
+Act as a senior HR recruiter.
+
+Evaluate the resume below and provide detailed feedback.
+
+Resume:
+{resume_text}
+
+Return the result in the following format:
+
+Strengths:
+- List key strengths
+
+Weaknesses:
+- Identify missing skills or weak areas
+
+Suggestions:
+- Provide actionable improvements
+
+Resume Score:
+- Score out of 100

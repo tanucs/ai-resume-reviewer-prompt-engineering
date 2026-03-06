@@ -1,0 +1,16 @@
+Name: John Doe
+
+Education:
+B.Tech in Computer Science
+
+Skills:
+Python
+SQL
+Excel
+
+Projects:
+Sales Data Analysis using Python
+Student Management System
+
+Experience:
+Internship at XYZ Company as Data Analyst Intern
